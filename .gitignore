@@ -1,0 +1,13 @@
+# Go executables
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test binaries
+*.test
+
+# Output binary built by 'go build' (if single file or named output)
+bin/
+main
